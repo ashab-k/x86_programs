@@ -1,0 +1,6 @@
+# Ignore files with no extension
+*
+!*/
+!*.* 
+*.o
+*.DS_Store
